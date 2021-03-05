@@ -4,7 +4,7 @@ Here is the docsify release process.
 
 1. Create a release PR. [New pull request](https://github.com/docsifyjs/docsify/compare/master...develop)
 
-> You can write the Changelog manually, such as [#1524](https://github.com/docsifyjs/docsify/pull/1524)
+> You can write the Changelog manually, such as [#1524](https://github.com/docsifyjs/docsify/pull/1524)  
 > Waiting for a review from [@docsifyjs/reviewers](https://github.com/orgs/docsifyjs/teams/reviewers)
 
 2. Pull the latest changes
@@ -49,7 +49,7 @@ npm run pub
 
 ![](https://cdn.jsdelivr.net/gh/sy-records/staticfile/images/docsify/release.png)
 
-> **Note**: Changelog and test snapshots may need to be updated(`npm run test:integration -- -u`)
+> **Note**: Changelog and test snapshots may need to be updated(`npm run test:integration -- -u`)  
 > [a2132c89](https://github.com/docsifyjs/docsify/commit/a2132c89eabc0d93c9501479d430ce44205b0b47), [8f3d8c9a](https://github.com/docsifyjs/docsify/commit/8f3d8c9ac907fd41e3da8771a8ee2fe164fd8189)
 
 9. Checkout the master branch
