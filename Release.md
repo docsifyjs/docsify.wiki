@@ -50,7 +50,7 @@ npm run pub
 ![](https://cdn.jsdelivr.net/gh/sy-records/staticfile/images/docsify/release.png)
 
 > **Note**: Changelog and test snapshots may need to be updated(`npm run test:integration -- -u`)  
-> [a2132c89](https://github.com/docsifyjs/docsify/commit/a2132c89eabc0d93c9501479d430ce44205b0b47), [8f3d8c9a](https://github.com/docsifyjs/docsify/commit/8f3d8c9ac907fd41e3da8771a8ee2fe164fd8189)
+> If there are changes, remember to submit them. such as: [a2132c89](https://github.com/docsifyjs/docsify/commit/a2132c89eabc0d93c9501479d430ce44205b0b47), [8f3d8c9a](https://github.com/docsifyjs/docsify/commit/8f3d8c9ac907fd41e3da8771a8ee2fe164fd8189)
 
 9. Checkout the master branch
 
