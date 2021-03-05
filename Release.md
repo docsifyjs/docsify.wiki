@@ -1,0 +1,92 @@
+Here is the docsify release process.
+
+## Steps
+
+1. Create a release PR. [New pull request](https://github.com/docsifyjs/docsify/compare/master...develop)
+
+> You can write the Changelog manually, such as [#1524](https://github.com/docsifyjs/docsify/pull/1524)
+> Waiting for a review from [@docsifyjs/reviewers](https://github.com/orgs/docsifyjs/teams/reviewers)
+
+2. Pull the latest changes
+
+> The develop and master branch should be up to date with the remote.
+
+```bash
+git clone git@github.com:docsifyjs/docsify.git
+```
+
+3. Check whether you have npm access or not
+
+> If not, please contact [@docsifyjs/reviewers](https://github.com/orgs/docsifyjs/teams/reviewers)
+
+4. Checkout the develop branch
+
+> The current default branch is develop, you can skip this step.
+
+5. Install dependencies
+
+```bash
+npm run bootstrap
+```
+
+6. Run all tests
+
+```bash
+npm run test
+```
+
+7. Make sure the lib, theme folder and others are created and verify the numbers of files present in the lib theme and src
+
+8. Run publish script
+
+```bash
+npm run pub
+```
+
+- it will ask for the version, give the version. such as: `4.12.0`
+- It will do the release. [ed4b5be6](https://github.com/docsifyjs/docsify/commit/ed4b5be698d84967532b4667b832b33fdf488d8a)
+- It will also push the changes to the develop branch (verify this)
+
+![](https://cdn.jsdelivr.net/gh/sy-records/staticfile/images/docsify/release.png)
+
+> **Note**: Changelog and test snapshots may need to be updated(`npm run test:integration -- -u`)
+> [a2132c89](https://github.com/docsifyjs/docsify/commit/a2132c89eabc0d93c9501479d430ce44205b0b47), [8f3d8c9a](https://github.com/docsifyjs/docsify/commit/8f3d8c9ac907fd41e3da8771a8ee2fe164fd8189)
+
+9. Checkout the master branch
+
+```bash
+git checkout master
+```
+
+10. Pull the changes from remote develop
+
+```bash
+git merge develop
+```
+
+11. Push the changes to master
+
+```bash
+git push
+```
+
+12. Release the version tag in GitHub
+
+go to [https://github.com/docsifyjs/docsify/releases](https://github.com/docsifyjs/docsify/releases)
+
+## Verify
+
+1. Check the version of both docsify and docsify-server-renderer in npm
+
+- [docsify](https://www.npmjs.com/package/docsify)
+- [docsify-server-renderer](https://www.npmjs.com/package/docsify-server-renderer)
+
+2. Compare the develop and master branch in our github
+
+> there should not be any difference in the commit. both should be same.
+
+3. Check the changelogs in both branches
+
+4. The release PR ([4.12.0](https://github.com/docsifyjs/docsify/pull/1493)) should be merged/closed automatically by now
+
+> if not then there is some problem.
