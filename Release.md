@@ -82,7 +82,7 @@ Go to [https://github.com/docsifyjs/docsify/releases](https://github.com/docsify
 - [docsify](https://www.npmjs.com/package/docsify)
 - [docsify-server-renderer](https://www.npmjs.com/package/docsify-server-renderer)
 
-2. Compare the `develop` and `main`` branches in our github
+2. Compare the `develop` and `main` branches in our github
 
 > there should not be any differences in commits; both should be same.
 
