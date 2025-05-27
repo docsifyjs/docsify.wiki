@@ -26,7 +26,7 @@ git clone git@github.com:docsifyjs/docsify.git
 5. Install dependencies
 
 ```bash
-npm run bootstrap
+npm i 
 ```
 
 6. Run all tests
@@ -77,10 +77,10 @@ Go to [https://github.com/docsifyjs/docsify/releases](https://github.com/docsify
 
 ## Verify
 
-1. Check the version of both docsify and docsify-server-renderer in npm
+1. Check the version of both docsify ~and docsify-server-renderer~ in npm
 
 - [docsify](https://www.npmjs.com/package/docsify)
-- [docsify-server-renderer](https://www.npmjs.com/package/docsify-server-renderer)
+~- [docsify-server-renderer](https://www.npmjs.com/package/docsify-server-renderer)~
 
 2. Compare the `develop` and `main` branches in our github
 
